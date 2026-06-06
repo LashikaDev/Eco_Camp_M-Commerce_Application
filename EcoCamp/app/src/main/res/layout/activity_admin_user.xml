@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminUserActivity">
+
+    <EditText
+        android:id="@+id/addProductSearchTextView"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginEnd="35dp"
+        android:background="@drawable/bg_shape_4"
+        android:drawableEnd="@drawable/icon_search"
+        android:drawablePadding="8dp"
+        android:elevation="3dp"
+        android:ems="10"
+        android:fontFamily="@font/inter_medium"
+        android:hint="Search Here..."
+        android:inputType="text"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@color/text_color_4"
+        android:textColorHighlight="#76C2BA"
+        android:textColorHint="@color/text_color_1"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@+id/constraintLayout2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/constraintLayout2"
+        tools:ignore="Autofill,HardcodedText,LabelFor,VisualLintTextFieldSize" />
+
+    <FrameLayout
+        android:id="@+id/adminProductFrameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/adminUserConstraintLayout"
+                android:layout_width="match_parent"
+                android:layout_height="172dp"
+                android:background="@drawable/bg_gradient_1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageButton
+                    android:id="@+id/adminUserButton1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="52dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/icon_back"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck,ImageContrastCheck" />
+
+                <TextView
+                    android:id="@+id/equipmentTextView1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins_medium"
+                    android:gravity="center"
+                    android:text="@string/admin_text2"
+                    android:textColor="@color/accent_light"
+                    android:textSize="19sp"
+                    app:layout_constraintBottom_toBottomOf="@+id/adminUserButton1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/adminUserButton1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="-37dp"
+        android:background="@drawable/bg_shape_5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/adminProductFrameLayout1"
+        tools:ignore="TextSizeCheck">
+
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="42dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck,UselessLeaf">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/userDataInputLayout1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:hint="@string/add_user_text1"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:placeholderText="@string/add_user_text1"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/userDataInput1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/userDataInputLayout2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="8dp"
+                    android:hint="@string/add_user_text2"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:placeholderText="@string/add_user_text2"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/userDataInput2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/userDataInputLayout3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="8dp"
+                    android:hint="@string/add_user_text3"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:placeholderText="@string/add_user_text3"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/userDataInput3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Button
+                    android:id="@+id/userDisableButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:layout_marginTop="25dp"
+                    android:backgroundTint="@color/primary_color"
+                    android:fontFamily="@font/inter_semibold"
+                    android:letterSpacing="0.02"
+                    android:text="Disable Account"
+                    android:textSize="15.5sp"
+                    android:textStyle="normal"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+
+                <Button
+                    android:id="@+id/userRemoveButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:layout_marginTop="5dp"
+                    android:backgroundTint="@color/primary_color"
+                    android:fontFamily="@font/inter_semibold"
+                    android:letterSpacing="0.02"
+                    android:text="Remove Account"
+                    android:textSize="15.5sp"
+                    android:textStyle="normal"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

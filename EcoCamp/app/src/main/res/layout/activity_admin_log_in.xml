@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminLogInActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="SpeakableTextPresentCheck,VisualLintButtonSize">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/ConstraintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".SignInActivity">
+
+            <ImageView
+                android:id="@+id/adminSignInImageView"
+                android:layout_width="0dp"
+                android:layout_height="280dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/bg_image_2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="ContentDescription,ImageContrastCheck,MissingConstraints" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/adminEmailInputLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="28dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="28dp"
+                android:hint="@string/email"
+                android:textColorHint="@color/text_color_2"
+                app:boxBackgroundColor="@color/primary_light"
+                app:boxBackgroundMode="outline"
+                app:boxCornerRadiusBottomEnd="30dp"
+                app:boxCornerRadiusBottomStart="30dp"
+                app:boxCornerRadiusTopEnd="30dp"
+                app:boxCornerRadiusTopStart="30dp"
+                app:boxStrokeWidth="0dp"
+                app:boxStrokeWidthFocused="1.5dp"
+                app:hintAnimationEnabled="true"
+                app:hintEnabled="true"
+                app:hintTextColor="@color/text_color_3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/titleSignIn2"
+                app:placeholderText="@string/email"
+                app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                app:placeholderTextColor="@color/text_color_1">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/adminEmailInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#E4E7EB"
+                    android:drawableStart="@drawable/icon_email"
+                    android:drawablePadding="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:inputType="text|textEmailAddress"
+                    android:padding="16dp"
+                    android:paddingStart="18dp"
+                    android:paddingRight="22dp"
+                    android:textColorHighlight="#76C2BA"
+                    android:textColorLink="@color/primary_hover"
+                    android:textSize="14sp"
+                    tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/adminPasswordInputLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="28dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="28dp"
+                android:hint="@string/password"
+                android:textColorHint="@color/text_color_2"
+                app:boxBackgroundColor="@color/primary_light"
+                app:boxBackgroundMode="outline"
+                app:boxCornerRadiusBottomEnd="30dp"
+                app:boxCornerRadiusBottomStart="30dp"
+                app:boxCornerRadiusTopEnd="30dp"
+                app:boxCornerRadiusTopStart="30dp"
+                app:boxStrokeWidth="0dp"
+                app:boxStrokeWidthFocused="1.5dp"
+                app:endIconMode="password_toggle"
+                app:endIconTint="@color/text_color_2"
+                app:hintAnimationEnabled="true"
+                app:hintEnabled="true"
+                app:hintTextColor="@color/text_color_3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/adminEmailInputLayout"
+                app:placeholderText="@string/password"
+                app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                app:placeholderTextColor="@color/text_color_1">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/adminPasswordInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#E4E7EB"
+                    android:drawableStart="@drawable/icon_password"
+                    android:drawablePadding="10dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:inputType="text|textPassword"
+                    android:padding="16dp"
+                    android:paddingLeft="22dp"
+                    android:paddingRight="22dp"
+                    android:textColorHighlight="#76C2BA"
+                    android:textColorLink="@color/primary_hover"
+                    android:textSize="14sp"
+                    tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/adminSignInButton"
+                android:layout_width="0dp"
+                android:layout_height="53dp"
+                android:layout_marginStart="28dp"
+                android:layout_marginTop="25dp"
+                android:layout_marginEnd="28dp"
+                android:backgroundTint="@color/primary_color"
+                android:fontFamily="@font/inter_semibold"
+                android:letterSpacing="0.1"
+                android:text="@string/signin_btn"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/adminPasswordInputLayout"
+                tools:ignore="VisualLintButtonSize" />
+
+            <View
+                android:id="@+id/divider_left"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="25dp"
+                android:background="@color/smoke"
+                app:layout_constraintEnd_toStartOf="@id/textOR"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/adminSignInButton"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/textOR"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:paddingHorizontal="8dp"
+                android:text="OR"
+                android:textColor="@color/smoke"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@id/divider_left"
+                app:layout_constraintEnd_toStartOf="@id/divider_right"
+                app:layout_constraintStart_toEndOf="@id/divider_left"
+                app:layout_constraintTop_toTopOf="@+id/divider_left"
+                tools:ignore="HardcodedText,TextContrastCheck" />
+
+            <View
+                android:id="@+id/divider_right"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginEnd="30dp"
+                android:background="@color/smoke"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/textOR"
+                app:layout_constraintTop_toTopOf="@id/divider_left" />
+
+            <TextView
+                android:id="@+id/userSignInLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:autoLink="none"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter_regular"
+                android:text="@string/user"
+                android:textColor="@color/text_color_2"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.498"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textOR"
+                tools:ignore="TextContrastCheck,TouchTargetSizeCheck" />
+
+            <TextView
+                android:id="@+id/titleSignIn"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="0dp"
+                android:text="Welcome Back..!"
+                android:textAlignment="center"
+                android:textColor="@color/primary_color"
+                android:textSize="26sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/adminSignInImageView"
+                tools:ignore="HardcodedText,TextSizeCheck" />
+
+            <TextView
+                android:id="@+id/titleSignIn2"
+                android:layout_width="0dp"
+                android:layout_height="30dp"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="0dp"
+                android:text="Admin Sign In"
+                android:textAlignment="center"
+                android:textColor="@color/primary_color"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/subtitleSignIn"
+                tools:ignore="HardcodedText,TextSizeCheck" />
+
+            <TextView
+                android:id="@+id/subtitleSignIn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:fontFamily="@font/poppins_medium"
+                android:text="Login to continue Admin Console."
+                android:textAlignment="center"
+                android:textColor="@color/text_color_4"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.496"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/titleSignIn"
+                tools:ignore="HardcodedText" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

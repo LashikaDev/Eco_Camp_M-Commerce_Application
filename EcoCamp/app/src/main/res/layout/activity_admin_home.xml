@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminHomeActivity">
+
+    <EditText
+        android:id="@+id/productAllTextView"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginEnd="35dp"
+        android:background="@drawable/bg_shape_4"
+        android:drawableEnd="@drawable/icon_search"
+        android:drawablePadding="8dp"
+        android:elevation="3dp"
+        android:ems="10"
+        android:fontFamily="@font/inter_medium"
+        android:hint="Search Here..."
+        android:inputType="text"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@color/text_color_4"
+        android:textColorHighlight="#76C2BA"
+        android:textColorHint="@color/text_color_1"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@+id/constraintLayout2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/constraintLayout2"
+        tools:ignore="Autofill,HardcodedText,LabelFor,VisualLintTextFieldSize" />
+
+    <FrameLayout
+        android:id="@+id/contactFrameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/contactConstraintLayout"
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:background="@drawable/bg_gradient_2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/contactTextView1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="55dp"
+                    android:fontFamily="@font/poppins_medium"
+                    android:gravity="center"
+                    android:text="@string/admin_text1"
+                    android:textColor="@color/accent_light"
+
+                    android:textSize="19sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.497"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="HardcodedText" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="-37dp"
+        android:background="@drawable/bg_shape_5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/contactFrameLayout1"
+        tools:ignore="TextSizeCheck">
+
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="50dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <androidx.cardview.widget.CardView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginEnd="7dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="12dp"
+                        tools:ignore="RtlHardcoded">
+
+                        <Button
+                            android:id="@+id/adminButton1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/primary_color"
+                            android:gravity="center_vertical|center"
+                            android:paddingTop="10dp"
+                            android:text="@string/admin_text2"
+                            android:textAlignment="center"
+                            android:textSize="15sp"
+                            app:icon="@drawable/admin_img_1"
+                            app:iconGravity="top"
+                            app:iconPadding="-15dp"
+                            app:iconSize="70dp"
+                            tools:ignore="DuplicateIds,DuplicateSpeakableTextCheck,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginStart="7dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="12dp">
+
+                        <Button
+                            android:id="@+id/adminButton2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/primary_color"
+                            android:gravity="center_vertical|center"
+                            android:paddingTop="10dp"
+                            android:text="@string/admin_text3"
+                            android:textAlignment="center"
+                            android:textSize="15sp"
+                            app:icon="@drawable/admin_img_3"
+                            app:iconGravity="top"
+                            app:iconPadding="-15dp"
+                            app:iconSize="70dp"
+                            tools:ignore="DuplicateIds,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <androidx.cardview.widget.CardView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginEnd="7dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="12dp"
+                        tools:ignore="RtlHardcoded">
+
+                        <Button
+                            android:id="@+id/adminButton3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/primary_color"
+                            android:gravity="center_vertical|center"
+                            android:paddingTop="10dp"
+                            android:text="@string/admin_text4"
+                            android:textAlignment="center"
+                            android:textSize="15sp"
+                            app:icon="@drawable/admin_img_4"
+                            app:iconGravity="top"
+                            app:iconPadding="-12dp"
+                            app:iconSize="65dp"
+                            tools:ignore="DuplicateIds,DuplicateSpeakableTextCheck,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginStart="7dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="12dp">
+
+                        <Button
+                            android:id="@+id/adminButton4"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/primary_color"
+                            android:gravity="center_vertical|center"
+                            android:paddingTop="10dp"
+                            android:text="@string/admin_text5"
+                            android:textAlignment="center"
+                            android:textSize="15sp"
+                            app:icon="@drawable/admin_img_5"
+                            app:iconGravity="top"
+                            app:iconPadding="-15dp"
+                            app:iconSize="70dp"
+                            tools:ignore="DuplicateIds,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <androidx.cardview.widget.CardView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginEnd="7dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="12dp"
+                        tools:ignore="RtlHardcoded">
+
+                        <Button
+                            android:id="@+id/adminButton5"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/primary_color"
+                            android:gravity="center_vertical|center"
+                            android:paddingTop="10dp"
+                            android:text="@string/admin_text6"
+                            android:textAlignment="center"
+                            android:textSize="15sp"
+                            app:icon="@drawable/admin_img_6"
+                            app:iconGravity="top"
+                            app:iconPadding="-15dp"
+                            app:iconSize="70dp"
+                            tools:ignore="DuplicateIds,DuplicateSpeakableTextCheck,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_marginStart="7dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="12dp">
+
+                        <Button
+                            android:id="@+id/adminButton6"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/primary_color"
+                            android:gravity="center_vertical|center"
+                            android:paddingTop="14dp"
+                            android:text="@string/admin_text7"
+                            android:textAlignment="center"
+                            android:textSize="15sp"
+                            app:icon="@drawable/admin_img_7"
+                            app:iconGravity="top"
+                            app:iconPadding="-8dp"
+                            app:iconSize="65dp"
+                            tools:ignore="DuplicateIds,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/adminButton7"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/secondary_hover"
+                    android:gravity="center"
+                    android:text="@string/admin_text8"
+                    android:textAlignment="center"
+                    android:textSize="15sp"
+                    app:icon="@drawable/icon_logout"
+                    app:iconGravity="textStart"
+                    app:iconSize="40dp"
+                    tools:ignore="InefficientWeight,TextContrastCheck,VisualLintButtonSize" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

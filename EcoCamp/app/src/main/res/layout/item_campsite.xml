@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="8dp"
+        app:cardBackgroundColor="@color/accent_light"
+        app:cardCornerRadius="15dp"
+        app:cardElevation="0.9dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/campsiteImageView"
+                android:layout_width="114dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_shape_6"
+                android:backgroundTint="@color/accent_color"
+                android:elevation="1dp"
+                android:padding="5dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/camping_image_1"
+                tools:ignore="ContentDescription,ImageContrastCheck" />
+
+            <TextView
+                android:id="@+id/campsiteNameText1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:fontFamily="@font/poppins_medium"
+                android:includeFontPadding="false"
+                android:text="@string/campsite_text2"
+                android:textColor="@color/text_color_3"
+                android:textSize="13.5sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/campsiteImageView"
+                app:layout_constraintTop_toTopOf="@+id/campsiteImageView"
+                tools:ignore="TextContrastCheck" />
+
+            <TextView
+                android:id="@+id/campsiteDetailsText1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:fontFamily="@font/poppins_medium"
+                android:includeFontPadding="false"
+                android:justificationMode="inter_word"
+                android:maxLines="2"
+                android:text="@string/campsite_text3"
+                android:textAlignment="inherit"
+                android:textColor="@color/text_color_4"
+                android:textSize="11sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/campsiteNameText1"
+                app:layout_constraintTop_toBottomOf="@+id/campsiteNameText1"
+                app:lineHeight="15dp"
+                tools:ignore="HardcodedText,TextContrastCheck,UnusedAttribute,VisualLintLongText" />
+
+            <RatingBar
+                android:id="@+id/campsiteRatingBar"
+                style="?android:ratingBarStyleSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-8dp"
+                android:backgroundTint="@color/primary_color"
+                android:minWidth="150dp"
+                android:minHeight="20dp"
+                android:numStars="5"
+                android:padding="0dp"
+                android:progressBackgroundTint="@color/gray"
+                android:progressTint="@color/secondary_hover"
+                android:rating="4"
+                android:scaleX="0.8"
+                android:scaleY="0.8"
+                android:stepSize="0.5"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/campsiteDetailsText1"
+                app:layout_constraintTop_toBottomOf="@+id/campsiteDetailsText1" />
+
+            <Button
+                android:id="@+id/campsiteContactButton"
+                android:layout_width="80dp"
+                android:layout_height="38dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/text_color_4"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:text="@string/branch_text11"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/campsiteViewButton"
+                app:layout_constraintTop_toBottomOf="@+id/campsiteDetailsText1"
+                app:layout_constraintVertical_bias="0.0"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck,TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+            <Button
+                android:id="@+id/campsiteViewButton"
+                android:layout_width="80dp"
+                android:layout_height="38dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="-2dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/text_color_3"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:text="@string/campsite_text4"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/campsiteDetailsText1"
+                app:layout_constraintTop_toBottomOf="@+id/campsiteDetailsText1"
+                app:layout_constraintVertical_bias="0.931"
+                tools:ignore="HardcodedText,TouchTargetSizeCheck,TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

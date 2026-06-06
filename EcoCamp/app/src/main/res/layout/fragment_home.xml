@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/homeConstraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".navigations.HomeFragment">
+
+    <LinearLayout
+        android:id="@+id/linearLayout3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:background="@color/white"
+            android:backgroundTint="@color/white">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constraintLayout"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:background="@drawable/bg_shape_3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="370dp"
+                    android:layout_height="230dp"
+                    android:layout_marginTop="20dp"
+                    android:alpha="0.07"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:srcCompat="@drawable/bg_image_4"
+                    tools:ignore="ContentDescription,VisualLintBounds" />
+
+                <ImageButton
+                    android:id="@+id/homeButton1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="23dp"
+                    android:background="@drawable/icon_more"
+                    app:layout_constraintBottom_toBottomOf="@+id/homeButton2"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/homeButton2"
+                    tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                <ImageButton
+                    android:id="@+id/homeButton3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="52dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/icon_notification"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="@+id/homeButton2"
+                    app:layout_constraintEnd_toStartOf="@+id/homeButton2"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck,ImageContrastCheck" />
+
+                <ImageButton
+                    android:id="@+id/homeButton2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="52dp"
+                    android:layout_marginEnd="24dp"
+                    android:background="@drawable/icon_shopping"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                <TextView
+                    android:id="@+id/homeTextView1"
+                    android:layout_width="188dp"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="20dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="@string/home_title"
+                    android:textColor="#FFFFFF"
+                    android:textSize="24sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/homeButton1"
+                    tools:ignore="TextSizeCheck,TextContrastCheck" />
+
+                <TextView
+                    android:id="@+id/homeTextView2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:elevation="3dp"
+                    android:fontFamily="@font/poppins_medium"
+                    android:text="@string/home_subtitle"
+                    android:textColor="@color/accent_color"
+                    android:textSize="14sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/homeTextView1"
+                    tools:ignore="TextContrastCheck" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <EditText
+                android:id="@+id/searchText"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="28dp"
+                android:layout_marginEnd="28dp"
+                android:background="@drawable/bg_shape_4"
+                android:drawableEnd="@drawable/icon_search"
+                android:drawablePadding="8dp"
+                android:elevation="3dp"
+                android:ems="10"
+                android:fontFamily="@font/inter_medium"
+                android:hint="Search Here..."
+                android:inputType="text"
+                android:paddingStart="20dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/text_color_4"
+                android:textColorHighlight="#76C2BA"
+                android:textColorHint="@color/text_color_1"
+                android:textSize="15sp"
+                app:layout_constraintBottom_toBottomOf="@+id/constraintLayout"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/constraintLayout"
+                tools:ignore="Autofill,HardcodedText,LabelFor,VisualLintTextFieldSize" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout3">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="147dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginEnd="24dp"
+                    app:cardBackgroundColor="@color/primary_color"
+                    app:cardCornerRadius="15dp"
+                    app:cardElevation="0dp"
+                    app:cardUseCompatPadding="false"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/sliderView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/slider_img_2"
+                        tools:ignore="ContentDescription" />
+                </androidx.cardview.widget.CardView>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="18dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/textView3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/categories"
+                    android:textColor="@color/text_color_4"
+                    android:textSize="16sp"
+                    tools:ignore="InefficientWeight" />
+
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/see_all"
+                    android:textColor="@color/text_color_3"
+                    android:textSize="13.5sp"
+                    tools:ignore="TextContrastCheck" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    tools:ignore="UselessParent">
+
+                    <Button
+                        android:id="@+id/categoryButton1"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="20dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="11dp"
+                        android:paddingBottom="8dp"
+                        app:icon="@drawable/category_icon_1"
+                        app:iconSize="46dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                    <Button
+                        android:id="@+id/categoryButton2"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="20dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="13dp"
+                        android:paddingBottom="9dp"
+                        app:icon="@drawable/category_icon_2"
+                        app:iconSize="42dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                    <Button
+                        android:id="@+id/categoryButton3"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="21dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="13dp"
+                        android:paddingBottom="9dp"
+                        app:icon="@drawable/category_icon_3"
+                        app:iconSize="42dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                    <Button
+                        android:id="@+id/categoryButton4"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="1dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="13dp"
+                        android:paddingBottom="9dp"
+                        app:icon="@drawable/category_icon_4"
+                        app:iconSize="42dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="360dp"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/categoryTextView1"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:lineHeight="17dp"
+                        android:text="Camping\nShelter"
+                        android:textAlignment="center"
+                        android:textColor="@color/text_color_4"
+                        android:textSize="12sp"
+                        tools:ignore="HardcodedText,UnusedAttribute,TextSizeCheck,TextSizeCheck" />
+
+                    <TextView
+                        android:id="@+id/categoryTextView2"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:lineHeight="17dp"
+                        android:text="Camping\nApparel"
+                        android:textAlignment="center"
+                        android:textColor="@color/text_color_4"
+                        android:textSize="12sp"
+                        tools:ignore="HardcodedText,UnusedAttribute" />
+
+                    <TextView
+                        android:id="@+id/categoryTextView3"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:lineHeight="17dp"
+                        android:text="Camping\nBackpack"
+                        android:textAlignment="center"
+                        android:textColor="@color/text_color_4"
+                        android:textSize="12sp"
+                        app:lineHeight="17dp"
+                        tools:ignore="HardcodedText,TextSizeCheck,UnusedAttribute" />
+
+                    <TextView
+                        android:id="@+id/categoryTextView4"
+                        android:layout_width="61dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="Camping\nDrinkware"
+                        android:textAlignment="center"
+                        android:textColor="@color/text_color_4"
+                        android:textSize="12sp"
+                        app:lineHeight="17dp"
+                        tools:ignore="HardcodedText,TextSizeCheck" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"
+                    tools:ignore="UselessParent">
+
+                    <Button
+                        android:id="@+id/categoryButton5"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="20dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="14dp"
+                        android:paddingBottom="9dp"
+                        app:icon="@drawable/category_icon_5"
+                        app:iconSize="40dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                    <Button
+                        android:id="@+id/categoryButton6"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="20dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="13dp"
+                        android:paddingBottom="5dp"
+                        app:icon="@drawable/category_icon_6"
+                        app:iconSize="40dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                    <Button
+                        android:id="@+id/categoryButton7"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:layout_marginEnd="20dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="13dp"
+                        android:paddingBottom="9dp"
+                        app:icon="@drawable/category_icon_7"
+                        app:iconSize="42dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                    <Button
+                        android:id="@+id/categoryButton8"
+                        android:layout_width="68dp"
+                        android:layout_height="74dp"
+                        android:backgroundTint="@color/icon_color_1"
+                        android:paddingLeft="13dp"
+                        android:paddingBottom="9dp"
+                        app:icon="@drawable/category_icon_8"
+                        app:iconSize="42dp"
+                        tools:ignore="ButtonStyle,RtlHardcoded,RtlSymmetry,SpeakableTextPresentCheck" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="360dp"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/categoryTextView5"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="Camping\nKitchen"
+                        android:textAlignment="center"
+                        android:textSize="12sp"
+                        app:lineHeight="17dp"
+                        tools:ignore="HardcodedText,TextSizeCheck" />
+
+                    <TextView
+                        android:id="@+id/categoryTextView6"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="Camping\nFurniture"
+                        android:textAlignment="center"
+                        android:textSize="12sp"
+                        app:lineHeight="17dp"
+                        tools:ignore="HardcodedText" />
+
+                    <TextView
+                        android:id="@+id/categoryTextView7"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="Camping\nLighting"
+                        android:textAlignment="center"
+                        android:textSize="12sp"
+                        app:lineHeight="17dp"
+                        tools:ignore="HardcodedText" />
+
+                    <TextView
+                        android:id="@+id/categoryTextView8"
+                        android:layout_width="60dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="Outdoor\nAccessories"
+                        android:textAlignment="center"
+                        android:textSize="12sp"
+                        app:lineHeight="17dp"
+                        tools:ignore="HardcodedText,TextSizeCheck" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="15dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/itemTextView1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/latest_item"
+                    android:textColor="@color/text_color_4"
+                    android:textSize="16sp"
+                    tools:ignore="InefficientWeight,NestedWeights" />
+
+                <TextView
+                    android:id="@+id/itemtextView2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/see_all"
+                    android:textColor="@color/text_color_3"
+                    android:textSize="13.5sp"
+                    tools:ignore="TextContrastCheck" />
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/latestRentItemRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:itemCount="4" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

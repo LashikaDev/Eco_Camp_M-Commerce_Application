@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "681528532431",
+    "project_id": "ecocamp-9d963",
+    "storage_bucket": "ecocamp-9d963.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681528532431:android:9660acff0073a13ca886ba",
+        "android_client_info": {
+          "package_name": "lk.ecocamping.ecocamp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681528532431-29fiicmm8e7c0m28eh828r7ib22dlpdr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "lk.ecocamping.ecocamp",
+            "certificate_hash": "86a4fa4da1f5077b626f16ad6dad40954bdb03b2"
+          }
+        },
+        {
+          "client_id": "681528532431-4qqe75jg2og9qs7qdd4oqsvjvvf42gdi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdVhkyRxfvTP1tLV7Z3K5nHGHSyJu-gsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681528532431-4qqe75jg2og9qs7qdd4oqsvjvvf42gdi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

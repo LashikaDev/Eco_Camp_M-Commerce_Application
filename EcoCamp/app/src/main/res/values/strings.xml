@@ -1,0 +1,177 @@
+<resources>
+    <!-- Sign Up & Sign In Activity -->
+    <string name="app_name">EcoCamp</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="email">Email</string>
+    <string name="mobile">Mobile</string>
+    <string name="password">Password</string>
+    <string name="signup_btn">SIGN UP</string>
+    <string name="signin_btn">SIGN IN</string>
+    <string name="continue_btn">Continue</string>
+    <string name="city">City</string>
+    <string name="province">Province</string>
+    <string name="address">Address</string>
+    <string name="postal_code">Postal Code</string>
+    <string name="remember_me">Remember me</string>
+    <string name="admin_user">Login as a <a href='#'>Admin Account</a></string>
+    <string name="user">Login as a <a href='#'>User Account</a></string>
+    <string name="verification">Check your inbox, Please..!</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="google_auth"> Continue with Google</string>
+    <string name="forgot_password"><a href='#'>Forgot Password?</a></string>
+    <string name="condition">By creating an account, You agree to <a href='#'>Privacy Policy</a> and <a href='#'><u>Terms of Service.</u></a> </string>
+    <string name="verification_text">We need to verify your email. We are already sent out the verification link. Please check it and confirm it\'s really you.</string>
+    <string name="otp_resend">Don\'t receive e-mail? <a href='#'><u>Resend again</u></a></string>
+    <string name="already_signin">Already have an account? <a href='#'><u>Sign In</u></a></string>
+    <string name="already_signup">Don\'t have an account? <a href='#'>Sign Up</a></string>
+    <!-- Welcome Activity -->
+    <string name="welcome_title1">Welcome to Eco Camp..!</string>
+    <string name="welcome_title2">Rent Camping Gear</string>
+    <string name="welcome_title3">Find the Perfect Campsite</string>
+    <string name="welcome_description1">Discover the easiest way to rent camping gear and plan your perfect outdoor adventure. eco camp helps you explore nature without the hassle.</string>
+    <string name="welcome_description2">Need a tent, sleeping bag, or stove? Browse and rent top quality camping gear with just a few taps. No need to buy just rent and enjoy.</string>
+    <string name="welcome_description3">Find and book the best campsites based on location, facilities, and reviews. Plan your trip effortlessly with Eco Camp.</string>
+    <!-- Home Activity -->
+    <string name="home_title">Hello..! Dear,</string>
+    <string name="home_subtitle">What camping gear are you looking for?</string>
+    <string name="categories">Categories</string>
+    <string name="see_all">See All</string>
+    <string name="account">Account</string>
+    <string name="rent">Rent</string>
+    <string name="cart">Cart</string>
+    <string name="campsite">Campsite</string>
+    <string name="latest_item">Latest Rent Items</string>
+    <!-- Product Activity -->
+    <string name="product_title">Product Details</string>
+    <string name="product_name">Camping Tents for Single Person</string>
+    <string name="product_price">500.00/=</string>
+    <string name="product_description">Description</string>
+    <string name="product_details">The Camp Creek will provide luxury home away from home the next time you want to get away. Since it use fiberglass poles
+    that connect to steel uprights, it provides ample interior space, with almost straight walls, to give you more usable space when you are inside. </string>
+    <string name="product_rent">Rent Now</string>
+    <string name="product_read_more">Read More</string>
+    <string name="product_read_less">Read Less</string>
+    <string name="product_add_Cart">Add to Cart</string>
+    <string name="product_old_price"><strike>Rs.600.00</strike></string>
+    <string name="product_duration">Select Duration</string>
+    <string name="product_Quantity">Quantity</string>
+    <string name="product_stock">In Stock</string>
+    <string name="product_share">Share</string>
+    <string name="product_sec_deposit_price">Rs.2000/=</string>
+    <string name="product_sec_deposit">Security deposit is refundable on the return of the Product.</string>
+    <string name="product_review">Reviews and Guide</string>
+    <!-- Cart Activity -->
+    <string name="cart_title">Cart</string>
+    <string name="cart_text1">Item Count :</string>
+    <string name="cart_text2">Subtotal :</string>
+    <string name="cart_text3">Security Deposit :</string>
+    <string name="cart_text4">Total</string>
+    <string name="cart_text5">Proceed to Checkout</string>
+    <string name="cart_text6">QTY : 1</string>
+    <string name="cart_text7">Rs.500.00</string>
+    <string name="cart_text8">Duration (In Days) : 1</string>
+    <!-- Checkout Activity -->
+    <string name="checkout_text1">Checkout</string>
+    <string name="checkout_text2">Place Order</string>
+    <string name="checkout_text3">Checkout Details</string>
+    <string name="checkout_text4">Shipping Details</string>
+    <string name="checkout_text5">Same as your current information?</string>
+    <string name="checkout_text6"> Local Pickup &amp; Drop-Off.</string>
+    <string name="checkout_text7"> Peer-to-Peer Shipping.</string>
+    <!-- Branch Fragment -->
+    <string name="branch_text1">Our Branches</string>
+    <string name="branch_text2">Kandy eco Hub</string>
+    <string name="branch_text3">Matale eco Hub</string>
+    <string name="branch_text4">Colombo eco Hub</string>
+    <string name="branch_text5">Dambulla eco Hub</string>
+    <string name="branch_text6">Address</string>
+    <string name="branch_text7">B12/1 Galaha Peradeniya Main Rd, Kandy.</string>
+    <string name="branch_text8">No:7/5 Kandegedara Road, Matale, Matale</string>
+    <string name="branch_text9">2AC, 122 Justice Akbar Mawatha, Colombo.</string>
+    <string name="branch_text10">V48, Rathmalgahaela, Vihara Junction, Dambulla.</string>
+    <string name="branch_text11">Contact</string>
+    <string name="branch_text12">Direction</string>
+    <!-- Product Fragment -->
+    <string name="Product_text1">Our Products</string>
+    <string name="Product_text2">All</string>
+    <string name="Product_text3">Shelter</string>
+    <string name="Product_text4">Apparel</string>
+    <string name="Product_text5">Backpack</string>
+    <string name="Product_text6">Tools</string>
+    <string name="Product_text7">Lighting</string>
+    <string name="Product_text8">Kitchen</string>
+    <string name="Product_text9">Furniture</string>
+    <string name="Product_text10">Drinkware</string>
+    <!-- Navigation Menu -->
+    <string name="navigation_text1">Our Branches</string>
+    <string name="navigation_text2">Contact Us</string>
+    <string name="navigation_text3">About Us</string>
+    <string name="navigation_text4">Terms of Service</string>
+    <string name="navigation_text5">Privacy Policy</string>
+    <!-- Other Components -->
+    <string name="alert_text_1">Alert Title</string>
+    <string name="alert_text_2">Alert Description</string>
+    <string name="alert_text_3">Confirm</string>
+    <string name="alert_text_4">Cancel</string>
+    <!-- Web Client ID -->
+    <string name="web_client_id">681528532431-4qqe75jg2og9qs7qdd4oqsvjvvf42gdi.apps.googleusercontent.com</string>
+    <!-- Profile Fragment -->
+    <string name="profile_text1">Profile</string>
+    <string name="profile_text2">Update Profile</string>
+    <!-- Logout Fragment -->
+    <string name="signout_text1">Sign Out</string>
+    <string name="signout_text2">Are you sure want to Signout?</string>
+    <!-- Navigation Drawer -->
+    <string name="menu_text1">My Profile</string>
+    <string name="menu_text2">Favourites</string>
+    <string name="menu_text3">Rent History</string>
+    <string name="menu_text4">Our Branches</string>
+    <string name="menu_text5">Contact Us</string>
+    <string name="menu_text6">About Us</string>
+    <string name="menu_text7">Terms &amp; Condition</string>
+    <string name="menu_text8">Sign Out</string>
+    <!-- Contact Fragment -->
+    <string name="contact_text1">Contact Us</string>
+    <string name="contact_text2">Your Name</string>
+    <string name="contact_text3">Your Email</string>
+    <string name="contact_text4">Subject</string>
+    <string name="contact_text5">Message</string>
+    <string name="contact_text6">Send</string>
+    <!-- Campsite Fragment -->
+    <string name="campsite_text1">Campsite</string>
+    <string name="campsite_text2">Safari Camp Wilpattu Park</string>
+    <string name="campsite_text3">Our safari camp is set in bush forest bordering a serene lake &amp; just 5 midnights drive distance to the Wilpattu National Park.
+        Perched in a mini nature reserve. Comfortable Glamping Experience - Bed room tent with an ensuite bathroom. Dine under the stars around a campfire. Exciting
+        dishes to choose from Guided Safaris. Plenty of walks &amp; Places of interestEnjoy our evening high-tea.</string>
+    <string name="campsite_text4">View</string>
+    <!-- Admin Home Activity -->
+    <string name="admin_text1">Admin Dashboard</string>
+    <string name="admin_text2">Users Management</string>
+    <string name="admin_text3">Equipment Management</string>
+    <string name="admin_text4">Campsite Management</string>
+    <string name="admin_text5">Order Management</string>
+    <string name="admin_text6">Payments Management</string>
+    <string name="admin_text7">Reports &amp; Analytics</string>
+    <string name="admin_text8">Sign Out</string>
+    <!-- Offline Activity -->
+    <string name="offline_text1">You\'re Offline</string>
+    <string name="offline_text2">Please connect to the internet \n and try again.</string>
+    <!-- Admin Product Activity -->
+    <string name="add_product_text1">Product Name</string>
+    <string name="add_product_text2">Product Description</string>
+    <string name="add_product_text3">Product Quantity</string>
+    <string name="add_product_text4">Product Price</string>
+    <string name="add_product_text5">Product Image</string>
+    <!-- Admin Campsite Activity -->
+    <string name="add_campsite_text1">Campsite Name</string>
+    <string name="add_campsite_text2">Campsite Description</string>
+    <string name="add_campsite_text3">Campsite Contact</string>
+    <string name="add_campsite_text4">Campsite Web Url</string>
+    <string name="add_campsite_text5">Campsite Image</string>
+    <string name="add_campsite_text6">Campsite Rating</string>
+    <!-- Admin User Activity -->
+    <string name="add_user_text1">First Name</string>
+    <string name="add_user_text2">Last Name</string>
+    <string name="add_user_text3">Email</string>
+</resources>

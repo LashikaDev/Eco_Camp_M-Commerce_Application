@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/spinnerTextView1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:drawableEnd="@drawable/icon_arrow_down"
+    android:fontFamily="@font/poppins_regular"
+    android:paddingStart="20dp"
+    android:paddingTop="3.5dp"
+    android:paddingEnd="20dp"
+    android:text="Hello"
+    android:textColor="@color/primary_color"
+    android:textSize="14sp"
+    tools:ignore="HardcodedText,RtlSymmetry,TextContrastCheck,UseCompatTextViewDrawableXml"></TextView>

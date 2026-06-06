@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CheckoutActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="90dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/checkoutConstraintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="165dp"
+            android:background="@drawable/bg_gradient_1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageButton
+                android:id="@+id/checkoutBackButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="52dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/icon_back"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck,ImageContrastCheck" />
+
+            <TextView
+                android:id="@+id/checkoutDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/poppins_medium"
+                android:gravity="center"
+                android:text="@string/checkout_text1"
+                android:textColor="@color/accent_light"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="@+id/checkoutBackButton"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/checkoutBackButton" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="-30dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/checkoutConstraintLayout"
+            tools:ignore="NestedScrolling">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_shape_5"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/checkoutConstraintLayout"
+                tools:ignore="TextSizeCheck">
+
+                <TextView
+                    android:id="@+id/checkoutDetailView"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginEnd="24dp"
+                    android:fontFamily="@font/inter_semibold"
+                    android:includeFontPadding="false"
+                    android:text="@string/checkout_text3"
+                    android:textSize="16.5sp"
+                    app:drawableEndCompat="@drawable/icon_arraw"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@+id/lineView4"
+                    android:layout_width="match_parent"
+                    android:layout_height="1.5dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="25dp"
+                    android:background="@color/primary_hover"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/checkoutDetailView"
+                    app:layout_constraintVertical_chainStyle="packed" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/firstNameInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="13dp"
+                    android:hint="@string/first_name"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toStartOf="@+id/lastNameInputLayout"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/lineView4"
+                    app:placeholderText="@string/first_name"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutFirstNameInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_username"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAutofill="no"
+                        android:inputType="text|textPersonName"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/lastNameInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="24dp"
+                    android:hint="@string/last_name"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintBottom_toBottomOf="@+id/firstNameInputLayout"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/firstNameInputLayout"
+                    app:layout_constraintTop_toTopOf="@+id/firstNameInputLayout"
+                    app:placeholderText="@string/last_name"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutLastNameInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_username"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAutofill="no"
+                        android:inputType="text|textPersonName"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/emailInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginEnd="24dp"
+                    android:hint="@string/email"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/firstNameInputLayout"
+                    app:placeholderText="@string/email"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutEmailInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_email"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text|textEmailAddress"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/mobileInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="55dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginEnd="24dp"
+                    android:hint="@string/mobile"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/emailInputLayout"
+                    app:placeholderText="@string/mobile"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutMobileInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_phone"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="phone"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <View
+                    android:id="@+id/lineView3"
+                    android:layout_width="match_parent"
+                    android:layout_height="1.5dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginEnd="25dp"
+                    android:background="@color/smoke"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/mobileInputLayout"
+                    app:layout_constraintVertical_chainStyle="packed" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/postalCodeInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginEnd="13dp"
+                    android:hint="@string/postal_code"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toStartOf="@+id/cityInputLayout"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/lineView3"
+                    app:placeholderText="@string/postal_code"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutPostalCodeInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_postal"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAutofill="no"
+                        android:inputType="text|textPersonName"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/cityInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginEnd="24dp"
+                    android:hint="@string/city"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintBottom_toBottomOf="@+id/postalCodeInputLayout"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/postalCodeInputLayout"
+                    app:layout_constraintTop_toTopOf="@+id/postalCodeInputLayout"
+                    app:placeholderText="@string/city"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutCityInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_city"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAutofill="no"
+                        android:inputType="text|textPersonName"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/provinceInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginEnd="24dp"
+                    android:hint="@string/province"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/postalCodeInputLayout"
+                    app:placeholderText="@string/province"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutProvinceInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_city"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/addressInputLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="9dp"
+                    android:layout_marginEnd="24dp"
+                    android:hint="@string/address"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/provinceInputLayout"
+                    app:placeholderText="@string/address"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/checkoutAddressInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_address"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <CheckBox
+                    android:id="@+id/informationCheckBox"
+                    android:layout_width="32dp"
+                    android:layout_height="30dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:padding="0dp"
+                    android:textColor="@color/text_color_2"
+                    android:textSize="13sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/addressInputLayout"
+                    tools:ignore="TouchTargetSizeCheck,DuplicateClickableBoundsCheck,DuplicateSpeakableTextCheck" />
+
+                <TextView
+                    android:id="@+id/checkouttextView8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="24dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:letterSpacing="0.005"
+                    android:lineSpacingExtra="1.5dp"
+                    android:paddingEnd="3dp"
+                    android:text="@string/checkout_text5"
+                    android:textSize="14.5sp"
+                    app:layout_constraintBottom_toBottomOf="@+id/informationCheckBox"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/informationCheckBox"
+                    app:layout_constraintTop_toTopOf="@+id/informationCheckBox"
+                    tools:ignore="RtlSymmetry" />
+
+                <TextView
+                    android:id="@+id/checkoutDetailView2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="22dp"
+                    android:layout_marginEnd="24dp"
+                    android:drawableEnd="@drawable/icon_arraw"
+                    android:fontFamily="@font/inter_semibold"
+                    android:includeFontPadding="false"
+                    android:text="@string/checkout_text4"
+                    android:textSize="16.5sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/informationCheckBox"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+                <View
+                    android:id="@+id/lineView5"
+                    android:layout_width="match_parent"
+                    android:layout_height="1.5dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginEnd="25dp"
+                    android:background="@color/primary_hover"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/checkoutDetailView2"
+                    app:layout_constraintVertical_chainStyle="packed" />
+
+                <TextView
+                    android:id="@+id/shippingCheckBox2"
+                    android:layout_width="0dp"
+                    android:layout_height="23dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="24dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/checkout_text6"
+                    android:textColor="@color/text_color_4"
+                    android:textSize="14.7sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/lineView5"
+                    tools:ignore="TextSizeCheck" />
+
+                <RadioGroup
+                    android:id="@+id/radioGroup"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="34dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="34dp"
+                    android:orientation="vertical"
+                    app:layout_constraintEnd_toEndOf="@+id/shippingCheckBox2"
+                    app:layout_constraintStart_toStartOf="@+id/shippingCheckBox2"
+                    app:layout_constraintTop_toBottomOf="@+id/shippingCheckBox2">
+
+                    <RadioButton
+                        android:id="@+id/radioButton1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="-5dp"
+                        android:layout_marginBottom="0dp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:letterSpacing="0.02"
+                        android:text="Kandy eco Hub"
+                        android:textSize="13sp"
+                        tools:ignore="DuplicateSpeakableTextCheck,HardcodedText,VisualLintButtonSize,TouchTargetSizeCheck,TextContrastCheck" />
+
+                    <RadioButton
+                        android:id="@+id/radioButton2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="-17dp"
+                        android:layout_marginBottom="0dp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:letterSpacing="0"
+                        android:text="Matale eco Hub"
+                        android:textSize="13sp"
+                        tools:ignore="HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+
+                    <RadioButton
+                        android:id="@+id/radioButton3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="-17dp"
+                        android:layout_marginBottom="0dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/poppins_regular"
+                        android:letterSpacing="0"
+                        android:text="Colombo eco Hub"
+                        android:textSize="13sp"
+                        tools:ignore="HardcodedText,TextContrastCheck" />
+
+                    <RadioButton
+                        android:id="@+id/radioButton4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="-17dp"
+                        android:layout_marginBottom="0dp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:letterSpacing="-0.01"
+                        android:text="Dambulla eco Hub"
+                        android:textSize="13sp"
+                        tools:ignore="HardcodedText,VisualLintButtonSize,TouchTargetSizeCheck" />
+
+                </RadioGroup>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/placeOrderButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="24dp"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/inter_semibold"
+                android:text="@string/checkout_text2"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

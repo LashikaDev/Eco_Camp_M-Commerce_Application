@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/alertConstraintLayout1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="280dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp"
+        app:cardBackgroundColor="@color/accent_light"
+        app:cardCornerRadius="5dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/alertEmailInputLayout"
+                android:layout_width="0dp"
+                android:layout_height="53.5dp"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="30dp"
+                android:hint="@string/email"
+                android:textColorHint="@color/text_color_2"
+                app:boxBackgroundColor="@color/primary_light"
+                app:boxBackgroundMode="outline"
+                app:boxCornerRadiusBottomEnd="25dp"
+                app:boxCornerRadiusBottomStart="25dp"
+                app:boxCornerRadiusTopEnd="25dp"
+                app:boxCornerRadiusTopStart="25dp"
+                app:boxStrokeWidth="0dp"
+                app:boxStrokeWidthFocused="1.5dp"
+                app:hintAnimationEnabled="true"
+                app:hintEnabled="true"
+                app:hintTextColor="@color/text_color_3"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/alertDescriptionTextView2"
+                app:placeholderText="@string/email"
+                app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                app:placeholderTextColor="@color/text_color_1">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/alertEmailInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#E4E7EB"
+                    android:drawableStart="@drawable/icon_email"
+                    android:drawablePadding="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:inputType="text|textEmailAddress"
+                    android:padding="16dp"
+                    android:paddingStart="18dp"
+                    android:paddingRight="22dp"
+                    android:textColorHighlight="#76C2BA"
+                    android:textColorLink="@color/primary_hover"
+                    android:textSize="14sp"
+                    tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <ImageView
+                android:id="@+id/alertImageView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/icon_password_reset"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/alertTitleTextView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_semibold"
+                android:text="@string/alert_text_1"
+                android:textColor="@color/text_color_3"
+                android:textSize="16sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/alertImageView2" />
+
+            <TextView
+                android:id="@+id/alertDescriptionTextView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="30dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/alert_text_2"
+                android:textColor="@color/text_color_5"
+                android:textSize="13.5sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/alertTitleTextView2"
+                tools:ignore="TextContrastCheck" />
+
+            <Button
+                android:id="@+id/forgotButton1"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="20dp"
+                android:backgroundTint="@color/accent_hover"
+                android:text="@string/alert_text_4"
+                android:textColor="@color/text_color_4"
+                app:layout_constraintBottom_toBottomOf="@+id/forgotButton2"
+                app:layout_constraintEnd_toStartOf="@+id/forgotButton2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/forgotButton2" />
+
+            <Button
+                android:id="@+id/forgotButton2"
+                android:layout_width="120dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="22dp"
+                android:text="Send"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/forgotButton1"
+                app:layout_constraintTop_toBottomOf="@+id/alertEmailInputLayout"
+                app:layout_constraintVertical_bias="1.0"
+                tools:ignore="HardcodedText,TextContrastCheck,UnknownIdInLayout" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

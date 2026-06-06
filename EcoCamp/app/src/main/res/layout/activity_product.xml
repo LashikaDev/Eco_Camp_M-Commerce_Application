@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:pointerIcon="arrow"
+    tools:context=".ProductActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="75dp"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="SpeakableTextPresentCheck">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/cartConstraintLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="380dp"
+                    android:background="@drawable/bg_gradient_1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageButton
+                        android:id="@+id/productBackButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="24dp"
+                        android:layout_marginTop="52dp"
+                        android:background="@android:color/transparent"
+                        android:src="@drawable/icon_back"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck,ImageContrastCheck" />
+
+                    <ImageButton
+                        android:id="@+id/productFavButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="52dp"
+                        android:layout_marginEnd="24dp"
+                        android:background="@android:color/transparent"
+                        android:src="@drawable/icon_star"
+                        android:visibility="invisible"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck,ImageContrastCheck" />
+
+                    <TextView
+                        android:id="@+id/productDetails"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:gravity="center"
+                        android:text="@string/product_title"
+                        android:textColor="@color/accent_light"
+                        android:textSize="20sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/productBackButton"
+                        app:layout_constraintEnd_toStartOf="@+id/productFavButton"
+                        app:layout_constraintStart_toEndOf="@+id/productBackButton"
+                        app:layout_constraintTop_toTopOf="@+id/productBackButton" />
+
+                    <ImageView
+                        android:id="@+id/shadowView"
+                        android:layout_width="320dp"
+                        android:layout_height="230dp"
+                        android:alpha="0.78"
+                        android:src="@drawable/bg_image_6"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintCircleRadius="60dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:ignore="ContentDescription,ImageContrastCheck" />
+
+                    <ImageView
+                        android:id="@+id/productView"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_marginStart="15dp"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginBottom="42dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.0"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/productBackButton"
+                        app:layout_constraintVertical_bias="0.0"
+                        app:srcCompat="@drawable/product_image_1"
+                        tools:ignore="ContentDescription,ImageContrastCheck" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="420dp"
+                    android:layout_marginTop="350dp"
+                    android:background="@drawable/bg_shape_5"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/cartConstraintLayout"
+                    tools:ignore="TextSizeCheck">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="24dp"
+                        android:layout_marginTop="22dp"
+                        android:layout_marginEnd="24dp"
+                        android:orientation="vertical"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:ignore="TextSizeCheck">
+
+                        <TextView
+                            android:id="@+id/productTextView1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:drawableEnd="@drawable/icon_next"
+                            android:fontFamily="@font/poppins_semibold"
+                            android:text="@string/product_name"
+                            android:textColor="@color/text_color_4"
+                            android:textSize="16.5sp"
+                            tools:ignore="UseCompatTextViewDrawableXml" />
+
+                        <View
+                            android:id="@+id/lineView1"
+                            android:layout_width="325dp"
+                            android:layout_height="2dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@color/text_color_3"
+                            app:layout_constraintEnd_toStartOf="@id/textOR"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/signInButton"
+                            app:layout_constraintVertical_chainStyle="packed" />
+
+                        <TextView
+                            android:id="@+id/productTextView3"
+                            android:layout_width="match_parent"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="5dp"
+                            android:fontFamily="@font/poppins_semibold"
+                            android:text="@string/product_description"
+                            android:textColor="@color/text_color_4"
+                            android:textSize="14sp"
+                            tools:ignore="TextSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/productTextView4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:ellipsize="end"
+                            android:fontFamily="@font/poppins_regular"
+                            android:justificationMode="inter_word"
+                            android:maxLines="3"
+                            android:text="@string/product_details"
+                            android:textColor="@color/text_color_4"
+                            android:textSize="12.5sp"
+                            tools:ignore="UnusedAttribute,VisualLintLongText" />
+
+                        <TextView
+                            android:id="@+id/productTextView5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_marginTop="-2sp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:fontFamily="@font/poppins_medium"
+                            android:text="@string/product_read_more"
+                            android:textColor="@color/text_color_3"
+                            android:textSize="13sp"
+                            tools:ignore="TouchTargetSizeCheck,TextContrastCheck" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="-8dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/currencyText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="0.05"
+                                android:fontFamily="@font/inter_medium"
+                                android:text="Rs."
+                                android:textColor="@color/text_color_6"
+                                android:textSize="16sp"
+                                tools:ignore="HardcodedText,TextContrastCheck" />
+
+                            <TextView
+                                android:id="@+id/productTextView2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="0.1"
+                                android:fontFamily="@font/inter_bold"
+                                android:text="@string/product_price"
+                                android:textColor="@color/text_color_6"
+                                android:textSize="22sp" />
+
+                            <TextView
+                                android:id="@+id/productTextView10"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_weight="0.05"
+                                android:fontFamily="@font/inter_medium"
+                                android:paddingTop="4dp"
+                                android:text="@string/product_old_price"
+                                android:textAlignment="inherit"
+                                android:textSize="12sp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                android:id="@+id/perDayText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_weight="0.2"
+                                android:fontFamily="@font/inter_semibold"
+                                android:paddingTop="1dp"
+                                android:text="(Per Day)"
+                                android:textSize="17sp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                android:id="@+id/emptyView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="0.5"
+                                android:visibility="invisible" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/lineView"
+                            android:layout_width="match_parent"
+                            android:layout_height="1.5dp"
+                            android:layout_marginTop="8dp"
+                            android:background="@color/smoke"
+                            app:layout_constraintEnd_toStartOf="@id/textOR"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/signInButton"
+                            app:layout_constraintVertical_chainStyle="packed" />
+
+                        <TextView
+                            android:id="@+id/productDuration"
+                            android:layout_width="match_parent"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="8dp"
+                            android:fontFamily="@font/poppins_semibold"
+                            android:text="@string/product_duration"
+                            android:textColor="@color/text_color_4"
+                            android:textSize="14sp"
+                            tools:ignore="TextSizeCheck" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="-4dp"
+                                    android:orientation="horizontal">
+
+                                    <TextView
+                                        android:id="@+id/startDate"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="10dp"
+                                        android:layout_weight="1"
+                                        android:fontFamily="@font/inter_regular"
+                                        android:text="Start Date"
+                                        android:textSize="12sp"
+                                        tools:ignore="HardcodedText,TooDeepLayout" />
+
+                                    <TextView
+                                        android:id="@+id/endDate"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="10dp"
+                                        android:layout_weight="1"
+                                        android:fontFamily="@font/inter_regular"
+                                        android:text="End Date"
+                                        android:textSize="12sp"
+                                        tools:ignore="HardcodedText" />
+
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginTop="-5dp"
+                                    android:layout_weight="1"
+                                    android:orientation="horizontal"
+                                    tools:ignore="NestedWeights">
+
+                                    <TextView
+                                        android:id="@+id/startSelectedDate"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="5dp"
+                                        android:layout_weight="1"
+                                        android:drawableStart="@drawable/icon_calender"
+                                        android:drawablePadding="6dp"
+                                        android:fontFamily="@font/inter_semibold"
+                                        android:text="00-00-0000"
+                                        android:textColor="@color/text_color_5"
+                                        android:textSize="15sp"
+                                        tools:ignore="HardcodedText,UseCompatTextViewDrawableXml" />
+
+                                    <TextView
+                                        android:id="@+id/endSelectedDate"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="5dp"
+                                        android:layout_weight="1"
+                                        android:drawableStart="@drawable/icon_calender"
+                                        android:drawablePadding="5dp"
+                                        android:fontFamily="@font/inter_semibold"
+                                        android:text="00-00-0000"
+                                        android:textColor="@color/text_color_5"
+                                        android:textSize="15sp"
+                                        tools:ignore="HardcodedText,UseCompatTextViewDrawableXml" />
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <Button
+                                android:id="@+id/pickDateButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/inter_semibold"
+                                android:text="Pick Date"
+                                android:textSize="15sp"
+                                tools:ignore="HardcodedText" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/lineView2"
+                            android:layout_width="match_parent"
+                            android:layout_height="1.5dp"
+                            android:layout_marginTop="9dp"
+                            android:background="@color/smoke"
+                            app:layout_constraintEnd_toStartOf="@id/textOR"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/signInButton"
+                            app:layout_constraintVertical_chainStyle="packed" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="7dp"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+                            <!-- Decrement Button -->
+                            <TextView
+                                android:id="@+id/textView10"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="0.3"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:paddingTop="3dp"
+                                android:text="@string/product_Quantity" />
+
+                            <Button
+                                android:id="@+id/decrementButton"
+                                android:layout_width="36dp"
+                                android:layout_height="43dp"
+                                android:padding="1dp"
+                                android:text="-"
+                                android:textSize="16sp"
+                                tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck" />
+
+                            <!-- Quantity TextView -->
+                            <TextView
+                                android:id="@+id/productTextView6"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/inter_medium"
+                                android:gravity="center"
+                                android:paddingStart="10dp"
+                                android:paddingEnd="10dp"
+                                android:text="1"
+                                android:textSize="17sp"
+                                tools:ignore="HardcodedText" />
+
+                            <!-- Increment Button -->
+                            <Button
+                                android:id="@+id/incrementButton"
+                                android:layout_width="36dp"
+                                android:layout_height="43dp"
+                                android:padding="1dp"
+                                android:text="+"
+                                android:textSize="16sp"
+                                tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck" />
+
+                            <TextView
+                                android:id="@+id/productTextView7"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:fontFamily="@font/poppins_medium"
+                                android:paddingStart="25dp"
+                                android:paddingTop="3dp"
+                                android:text="@string/product_stock"
+                                android:textSize="15sp"
+                                tools:ignore="RtlSymmetry" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="9dp"
+                            android:background="@drawable/bg_shape_2"
+                            android:backgroundTint="@color/accent_color"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:id="@+id/securityDepositText"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.1"
+                                    android:fontFamily="@font/inter_regular"
+                                    android:paddingStart="10dp"
+                                    android:paddingTop="2dp"
+                                    android:text="Security Deposit"
+                                    tools:ignore="HardcodedText,RtlSymmetry" />
+
+                                <TextView
+                                    android:id="@+id/productTextView8"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:fontFamily="@font/inter_regular"
+                                    android:paddingTop="2dp"
+                                    android:text="@string/product_sec_deposit_price"
+                                    android:textColor="@color/text_color_6"
+                                    tools:ignore="TextContrastCheck" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/noteView"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:fontFamily="@font/inter_regular"
+                                android:paddingStart="10dp"
+                                android:paddingTop="1dp"
+                                android:text="@string/product_sec_deposit"
+                                android:textSize="10sp"
+                                tools:ignore="RtlSymmetry,SmallSp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_marginBottom="20dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/productTextView9"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:drawableEnd="@drawable/icon_next"
+                                android:drawablePadding="10dp"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:foregroundGravity="center"
+                                android:gravity="center"
+                                android:includeFontPadding="false"
+                                android:pointerIcon="handwriting"
+                                android:text="@string/product_review"
+                                tools:ignore="HardcodedText,UseCompatTextViewDrawableXml" />
+
+                            <RatingBar
+                                android:id="@+id/productViewRatingBar"
+                                style="@style/Widget.AppCompat.RatingBar.Small"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:backgroundTint="@color/primary_color"
+                                android:minHeight="20dp"
+                                android:numStars="5"
+                                android:padding="0dp"
+                                android:progressBackgroundTint="@color/gray"
+                                android:progressTint="@color/secondary_hover"
+                                android:rating="4"
+                                android:scaleX="0.8"
+                                android:scaleY="0.8"
+                                android:stepSize="0.5"
+                                tools:ignore="InefficientWeight" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:background="@drawable/bg_shape_5"
+        android:backgroundTint="@color/primary_hover"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/shopContactButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18.5dp"
+                android:layout_weight="1"
+                android:backgroundTint="@android:color/transparent"
+                android:paddingBottom="22dp"
+                app:srcCompat="@drawable/icon_contact"
+                tools:ignore="ContentDescription,HardcodedText,RtlHardcoded,SpeakableTextPresentCheck" />
+
+            <Button
+                android:id="@+id/productRentButton"
+                android:layout_width="wrap_content"
+                android:layout_height="55dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/secondary_hover"
+                android:fontFamily="@font/inter_semibold"
+                android:text="@string/product_rent"
+                android:textSize="15sp"
+                tools:ignore="ButtonStyle,VisualLintButtonSize,TextContrastCheck" />
+
+            <Button
+                android:id="@+id/productAddCartButton"
+                android:layout_width="wrap_content"
+                android:layout_height="55dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="13dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_semibold"
+                android:text="@string/product_add_Cart"
+                android:textSize="15sp"
+                tools:ignore="ButtonStyle,VisualLintButtonSize" />
+
+        </LinearLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="38dp"
+        android:layout_marginBottom="13dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/contactText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_weight="1"
+            android:fontFamily="@font/inter_regular"
+            android:text="Contact"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            tools:ignore="HardcodedText,InefficientWeight,RtlHardcoded" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

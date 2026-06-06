@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/contactLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".navigations.ContactFragment" >
+
+    <FrameLayout
+        android:id="@+id/contactFrameLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/contactConstraintLayout"
+                android:layout_width="match_parent"
+                android:layout_height="175dp"
+                android:background="@drawable/bg_gradient_1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageButton
+                    android:id="@+id/contactButton1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginTop="52dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/icon_back"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="ContentDescription,SpeakableTextPresentCheck,TouchTargetSizeCheck,ImageContrastCheck" />
+
+                <TextView
+                    android:id="@+id/contactTextView1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins_medium"
+                    android:gravity="center"
+                    android:text="@string/contact_text1"
+                    android:textColor="@color/accent_light"
+                    android:textSize="20sp"
+                    app:layout_constraintBottom_toBottomOf="@+id/contactButton1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/contactButton1" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="-37dp"
+        android:background="@drawable/bg_shape_5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/contactFrameLayout1"
+        tools:ignore="TextSizeCheck">
+
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/contactInputLayout1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/contact_text2"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:placeholderText="@string/contact_text2"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1"
+                    tools:ignore="MissingConstraints">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/contactInput1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autofillHints=""
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_username"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:importantForAutofill="no"
+                        android:inputType="text|textPersonName"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="13.5sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/contactInputLayout2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/contact_text3"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/contactInputLayout1"
+                    app:placeholderText="@string/contact_text3"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/contactInput2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_email"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text|textEmailAddress"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="13.5sp"
+                        tools:ignore="RtlHardcoded,VisualLintTextFieldSize,TextContrastCheck,DuplicateSpeakableTextCheck" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/contactInputLayout3"
+                    android:layout_width="0dp"
+                    android:layout_height="55dp"
+                    android:layout_marginTop="10dp"
+                    android:hint="@string/contact_text4"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="30dp"
+                    app:boxCornerRadiusBottomStart="30dp"
+                    app:boxCornerRadiusTopEnd="30dp"
+                    app:boxCornerRadiusTopStart="30dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/contactInputLayout4"
+                    app:layout_constraintTop_toBottomOf="@+id/contactInputLayout2"
+                    app:placeholderText="@string/contact_text4"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1"
+                    tools:ignore="MissingConstraints">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/contactInput3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawableStart="@drawable/icon_subject"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:inputType="text"
+                        android:padding="16dp"
+                        android:paddingStart="22dp"
+                        android:paddingRight="22dp"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="13.5sp"
+                        tools:ignore="DuplicateIds,DuplicateSpeakableTextCheck,RtlHardcoded,TextContrastCheck,VisualLintTextFieldSize" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/contactInputLayout4"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="2dp"
+                    android:hint="@string/contact_text5"
+                    android:textColorHint="@color/text_color_2"
+                    app:boxBackgroundColor="@color/primary_light"
+                    app:boxBackgroundMode="outline"
+                    app:boxCornerRadiusBottomEnd="26dp"
+                    app:boxCornerRadiusBottomStart="26dp"
+                    app:boxCornerRadiusTopEnd="26dp"
+                    app:boxCornerRadiusTopStart="26dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="1.5dp"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextColor="@color/text_color_3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/contactInputLayout3"
+                    app:placeholderText="@string/contact_text5"
+                    app:placeholderTextAppearance="@style/TextAppearance.AppCompat.Small"
+                    app:placeholderTextColor="@color/text_color_1">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/contactInput4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:backgroundTint="#E4E7EB"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:gravity="clip_horizontal"
+                        android:inputType="textMultiLine"
+                        android:padding="20dp"
+                        android:paddingStart="25dp"
+                        android:paddingRight="22dp"
+                        android:pointerIcon="context_menu"
+                        android:textColor="@color/text_color_4"
+                        android:textColorHighlight="#76C2BA"
+                        android:textColorLink="@color/primary_hover"
+                        android:textSize="13.5sp"
+                        tools:ignore="DuplicateIds,DuplicateSpeakableTextCheck,RtlHardcoded,TextContrastCheck,VisualLintTextFieldSize" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Button
+                    android:id="@+id/contactButton2"
+                    android:layout_width="0dp"
+                    android:layout_height="53dp"
+                    android:layout_marginTop="23dp"
+                    android:backgroundTint="@color/primary_color"
+                    android:fontFamily="@font/inter_semibold"
+                    android:letterSpacing="0.02"
+                    android:text="@string/contact_text6"
+                    android:textSize="15.5sp"
+                    android:textStyle="normal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/contactInputLayout4"
+                    tools:ignore="VisualLintButtonSize" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

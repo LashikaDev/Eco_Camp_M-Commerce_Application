@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CustomDatePickerDialog" parent="Theme.AppCompat.Light.Dialog">
+        <!-- Change the header color -->
+        <item name="colorPrimary">@color/primary_color</item>
+        <!-- Change the text color on the header -->
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Change the color of the selected date -->
+        <item name="colorAccent">@color/primary_color</item>
+        <!-- Optional: Change the background color of the dialog -->
+        <item name="android:windowBackground">@color/white</item>
+        <!-- Customize the button color -->
+        <item name="android:buttonStyle">@style/CustomButtonStyle</item>
+    </style>
+
+    <style name="CustomButtonStyle">
+        <!-- Button text color -->
+        <item name="android:textColor">@color/primary_color</item>
+        <!-- Button background color -->
+        <item name="android:elevation">10dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opaque Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="smoke">#CACACA</color>
+    <color name="gray">#424040</color>
+    <color name="cream">#F2ECDE</color>
+    <!-- Main Colors -->
+    <color name="primary_color">#19988b</color>
+    <color name="primary_hover">#008080</color>
+    <color name="primary_light">#76C2BA</color>
+    <color name="secondary_color">#FEC52E</color>
+    <color name="secondary_hover">#FFC107</color>
+    <color name="accent_color">#E4E7EB</color>
+    <color name="accent_light">#f7f6fb</color>
+    <color name="accent_hover">#D7D8DB</color>
+    <!-- Text Colors -->
+    <color name="text_color_1">#AFAFAF</color>
+    <color name="text_color_2">#949494</color>
+    <color name="text_color_3">#19988b</color>
+    <color name="text_color_4">#454545</color>
+    <color name="text_color_5">#838383</color>
+    <color name="text_color_6">#FF5722</color>
+    <!-- Icon Color -->
+    <color name="icon_color_1">#1BA698</color>
+    <!-- Transparent Color -->
+    <color name="transparent_color_1">#4CFFFFFF</color>
+    <!-- Components Color -->
+    <color name="red_primary">#ed3535</color>
+    <!-- Bar Chart -->
+    <color name="bar_color1">#03A9F4</color>
+    <color name="bar_color2">#F44336</color>
+    <color name="bar_color3">#FFC107</color>
+    <color name="bar_color4">#4CAF50</color>
+    <color name="bar_color5">#9C27B0</color>
+    <color name="bar_color6">#FF5722</color>
+    <color name="bar_color7">#009688</color>
+</resources>
