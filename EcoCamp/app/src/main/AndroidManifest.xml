@@ -97,7 +97,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyAdVhkyRxfvTP1tLV7Z3K5nHGHSyJu-gsg" />
+            android:value=" " />
 
         <provider
             android:name="androidx.core.content.FileProvider"
